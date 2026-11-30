@@ -2,13 +2,55 @@
 id: whats-new
 title: What's new, in video
 type: whats-new
-last_reviewed: 2026-11-26
+last_reviewed: 2026-11-30
 tags: [whats-new, video]
 ---
 
 # What's new, in video
 
 Short silent videos of recent changes in Medipyxis, each with a description of what is on screen and why it matters.
+
+## What happens when a practice protocol is adopted or turned off?
+
+[Practice protocols notice](https://help.medipyxis.com/whats-new/practice-protocols-notice/) · 2 short videos
+
+Clinicians get an in-app notice when their practice adopts or turns off a protocol. The app asks you to confirm before turning a protocol off.
+
+## How do Practice Protocols work?
+
+[Practice Protocols](https://help.medipyxis.com/whats-new/practice-protocols/) · 6 short videos
+
+Practice Protocols let your practice write its own wound-care steps, or adopt one of the optional examples, and show them to clinicians during visits. Your practice's administrators and medical directors choose, write and turn on these protocols. Medipyxis never turns one on. A protocol is guidance only: it doesn't block saving, signing or finishing a visit.
+
+## How do signed and unsigned visits show on the Timeline and in the PDF?
+
+[Signed visits on the Timeline](https://help.medipyxis.com/whats-new/timeline-signoff/) · 1 short video
+
+On a patient's Timeline, a locked visit names the clinician who signed it, and its PDF reads "Signed by" and "SIGNED & FINALIZED". An unsigned draft shows Draft and "Entered by" its author, and its PDF shows PENDING SIGNATURE with no signer.
+
+## How does a patient import fill in a one-line address?
+
+[One-line address on import](https://help.medipyxis.com/whats-new/import-address-new/) · 1 short video
+
+When a patient file lists the address on one line, the import fills in the street, city, state and ZIP on the new chart, and tidies the ZIP to 62999-0001.
+
+## What happens when a re-import fills a missing address?
+
+[Re-import fills a blank address](https://help.medipyxis.com/whats-new/import-address-refill/) · 1 short video
+
+Re-importing a file for a patient already on file with no address fills in that address, listed under Needs Follow-Up, and changes nothing else. A row whose address differs from the one on file is held for review, and the chart keeps its original address.
+
+## How does a deceased patient’s chart describe the status?
+
+[Deceased status on the chart](https://help.medipyxis.com/whats-new/deceased-status-copy/) · 1 short video
+
+A deceased patient’s chart now shows the Deceased status with the note “Recorded in error? Use Clear deceased under Appointment messages.”
+
+## How are dates checked before a patient import?
+
+[Dates on a patient import](https://help.medipyxis.com/whats-new/preflight-dates/) · 1 short video
+
+When you review a patient file before importing, dates written as MM/DD/YYYY are read month-first and shown converted (12/31/1955 becomes 1955-12-31, 04/05/1950 becomes 1950-04-05), and the review screen no longer says the file has mixed formats.
 
 ## How do I search the Fax Review Queue?
 
@@ -39,6 +81,12 @@ When you open a new Wound Care Supplies Order, the ID / MRN box is already fille
 [Upload your consent form](https://help.medipyxis.com/whats-new/consent-upload/) · 1 short video
 
 In Administrator Hub, Consent Documentation, your practice can upload its own consent form as a PDF. Practices that have not uploaded a form see no change.
+
+## Deceased card and filter
+
+[Deceased card and filter](https://help.medipyxis.com/whats-new/deceased-filter/) · 1 short video
+
+All Patients has a Deceased card. Clicking it lists deceased patients, and the status filter shows Deceased.
 
 ## How do I record the indication on a debridement pop-up?
 
