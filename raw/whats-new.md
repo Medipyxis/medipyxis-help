@@ -2,13 +2,19 @@
 id: whats-new
 title: What's new, in video
 type: whats-new
-last_reviewed: 2026-11-28
+last_reviewed: 2026-11-30
 tags: [whats-new, video]
 ---
 
 # What's new, in video
 
 Short silent videos of recent changes in Medipyxis, each with a description of what is on screen and why it matters.
+
+## What happens when a practice protocol is adopted or turned off?
+
+[Practice protocols notice](https://help.medipyxis.com/whats-new/practice-protocols-notice/) · 2 short videos
+
+Clinicians get an in-app notice when their practice adopts or turns off a protocol. The app asks you to confirm before turning a protocol off.
 
 ## How do Practice Protocols work?
 
