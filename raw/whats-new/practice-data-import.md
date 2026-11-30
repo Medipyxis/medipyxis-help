@@ -4,7 +4,7 @@ title: How do I move my practice's patient data into Medipyxis?
 module: admin
 audience: [admin]
 type: whats-new
-last_reviewed: 2026-10-26
+last_reviewed: 2026-11-30
 tags: [whats-new, video, import, onboarding, csv, migration]
 related:
   - whats-new
@@ -15,9 +15,9 @@ related:
 
 # How do I move my practice's patient data into Medipyxis?
 
-Practice Onboarding imports your patient records from your old EHR system across nine guided steps: patients first, then insurance, medications, allergies, conditions, emergency contacts, wounds, clinical documents and historical wound photos, and past visits. You see every row before it is saved, rows with problems or identity collisions are held with a reason, and a results file tells you exactly what was imported.
+Import referral sources and providers into the CRM first, as its own step, then import patient records from your old EHR across nine guided steps: patients, insurance, medications, allergies, conditions, emergency contacts, wounds, clinical documents and historical wound photos, and past visits. You see every row before it is saved, rows with problems or identity collisions are held with a reason, and a results file tells you exactly what was imported. A missing or unknown patient sex does not block the import; it is flagged in the import report.
 
-The video has no sound, and a text description is below it. Every patient in it is a made-up test patient; staff names and emails are blurred.
+The video has no sound, and a text description is below it. Every patient in it is a made-up test patient; staff names and emails are blurred. The video shows the nine patient-data steps as they appear today, starting with Patients. The referral-source step described on this page is not in this recording yet.
 
 ## How does the import work, step by step?
 
@@ -46,7 +46,9 @@ Each step has its own CSV template. Upload your file, check that its columns are
 
 For the complete column-by-column specification, accepted values, and default rules for every template below, see [Practice Data Import CSV templates and column reference](/admin/practice-onboarding-csv-reference/).
 
-1. **1. Patients** (`patient_import_template.csv`): Names, dates of birth (`YYYY-MM-DD`), contact details and address, assigned provider (`provider_email`), optional prior EHR IDs (`prior_ehr_system`, `prior_ehr_mrn`, `duplicate_decision`, `force_distinct_patient`), and optional patient consent attestation columns (`consent_on_file` and 7 supporting `consent_*` columns).
+**First: referral sources and providers (CRM).** Load one de-duplicated list of clinics and people (one row per unique name plus address, or NPI). Then map patients to that list. Client data is taken as-is; anything unmatched is flagged in the import report and does not block the import. This step is being added to Practice Onboarding (expected by Friday, December 4, 2026). The nine patient-data steps below are already available and still start at Step 1, Patients.
+
+1. **1. Patients** (`patient_import_template.csv`): Names, dates of birth (`YYYY-MM-DD`), optional sex (`gender`, or a `sex` header; missing or unknown sex is flagged in the import report and does not block the import), contact details and address, assigned provider (`provider_email`), optional prior EHR IDs (`prior_ehr_system`, `prior_ehr_mrn`, `duplicate_decision`, `force_distinct_patient`), and optional patient consent attestation columns (`consent_on_file` and 7 supporting `consent_*` columns).
 2. **2. Insurance** (`insurance_import_template.csv`): Payer, subscriber/member ID, policy and group numbers linked to `patient_uid`.
 3. **3. Medications** (`medications_import_template.csv`): Current medications with dose, route, frequency and prescriber linked to `patient_uid`.
 4. **4. Allergies** (`allergies_import_template.csv`): Known allergies with allergy type, severity and reaction linked to `patient_uid`.
@@ -77,11 +79,11 @@ For the complete column-by-column specification, accepted values, and default ru
 
 ### What can I import into Medipyxis from my old EHR?
 
-Nine categories in dependency order: (1) Patients, (2) Insurance, (3) Medications, (4) Allergies, (5) Conditions / Comorbidities, (6) Emergency Contacts, (7) Wounds, (8) Documents & Historical Wound Photos (ZIP archive + manifest CSV), and (9) Past Visits (Visit History). Patients go first because every later step links its rows to the `patient_uid` created in Step 1. Wounds go in Step 7 so Step 8 and Step 9 can attach historical photos, wound-linked documents, and past visits to each imported `wound_uid` or `wound_id`.
+Referral sources and providers in the CRM come first, as their own step: one de-duplicated list (one row per unique name plus address, or NPI), then patients are mapped to it. Client data is taken as-is, and anything unmatched is flagged in the import report rather than silently changed or blocked. That CRM step is being added (expected by Friday, December 4, 2026). After that, nine patient-data categories, in dependency order: (1) Patients, (2) Insurance, (3) Medications, (4) Allergies, (5) Conditions / Comorbidities, (6) Emergency Contacts, (7) Wounds, (8) Documents & Historical Wound Photos (ZIP archive + manifest CSV), and (9) Past Visits (Visit History). Among those nine, patients go first because every later step links its rows to the `patient_uid` created in the Patients step. In the app today, that step is still labeled Step 1. Wounds go in Step 7 so Step 8 and Step 9 can attach historical photos, wound-linked documents, and past visits to each imported `wound_uid` or `wound_id`.
 
 ### What happens to rows with errors?
 
-Before anything is saved, every row is checked. Excel `sep=` preamble headers are stripped automatically, and rows with missing required fields, impossible calendar dates (such as `2026-02-31`), mixed `MM/DD/YYYY` and `DD/MM/YYYY` date formats, decimal-comma measurements (such as `2,5` instead of `2.5`), or invalid emails are marked in red with the exact reason. You can correct them on screen or skip them and import the rest. Skipped rows stay in the results file without a Medipyxis ID so you can fix them in your spreadsheet and import them later.
+Before anything is saved, every row is checked. Excel `sep=` preamble headers are stripped automatically, and rows with missing required fields, impossible calendar dates (such as `2026-02-31`), mixed `MM/DD/YYYY` and `DD/MM/YYYY` date formats, decimal-comma measurements (such as `2,5` instead of `2.5`), or invalid emails are marked in red with the exact reason. You can correct them on screen or skip them and import the rest. Skipped rows stay in the results file without a Medipyxis ID so you can fix them in your spreadsheet and import them later. A missing or unknown sex is not a required-field error and does not block the import; the patient is imported and the row is flagged in the import report.
 
 ### Will importing the same patient twice create a duplicate?
 
@@ -91,9 +93,13 @@ No. Re-importing the same patient reuses the existing chart and returns its `pat
 
 It is your file with one column added: each patient's new Medipyxis ID (`patient_uid`). The insurance, medication, allergy, condition, emergency contact, wound, and document steps use that ID to attach their rows to the right patient. Step 7 (Wounds) produces `wounds_import_results.csv` with `wound_uid` values for Step 8 (Documents & Historical Wound Photos) and Step 9 (Past Visits). The latest results file can be downloaded again from the step's card at any time.
 
+### What if a patient's sex is missing or unknown?
+
+Sex is optional and never blocks the import. Use M, F, Male, or Female in the Sex column (`gender`, or a `sex` header). A missing, unknown, or unrecognized value (including Unknown or Other) is left blank and flagged in the import report so it can be corrected later. The patient is still imported. Unrecognized values already appear as warnings today. Flagging a completely blank sex in the report is being added to the importer (expected by Friday, December 4, 2026).
+
 ### What if a patient has no provider in the file?
 
-The patient is still imported without a provider and listed under Needs Follow-Up so you can assign one. To assign providers during the import, put each provider's Medipyxis email in the `provider_email` column.
+Two different kinds of provider can appear during onboarding. If the patient's assigned clinician at your facility is missing, the patient is still imported without a provider and listed under Needs Follow-Up so you can assign one. To assign a clinician during the patient import, put that person's Medipyxis email in the `provider_email` column. Referral sources and providers in the CRM are handled separately: import that de-duplicated list first, then map patients to it. Client data is taken as-is. A patient who does not match a referral source or provider already on the list is still imported, and the unmatched item is flagged in the import report. It is not silently changed, and it does not block the import.
 
 ### Are documents and wound photos imported?
 

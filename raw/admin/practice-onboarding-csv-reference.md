@@ -6,7 +6,7 @@ audience: [admin]
 roles: [admin]
 type: reference
 estimated_minutes: 15
-last_reviewed: 2026-10-24
+last_reviewed: 2026-11-30
 app_route: /administrator/practice-onboarding
 related:
   - admin-practice-onboarding
@@ -19,11 +19,21 @@ prerequisites:
 
 # Practice Data Import CSV templates and column reference
 
-Use this column-by-column reference when preparing spreadsheets for the **Practice Onboarding** importer at `/administrator/practice-onboarding` (**Practice Onboarding** in the Administrator sidebar). Every column name, required flag, accepted value, validation rule, and fallback default below matches the live importer and downloadable CSV templates.
+Use this column-by-column reference when preparing spreadsheets for the **Practice Onboarding** importer at `/administrator/practice-onboarding` (**Practice Onboarding** in the Administrator sidebar). The nine patient-data templates below match the live importer and the downloadable CSV templates. Import order and sex rules on this page also reflect current import decisions, including two items still being added to the importer (expected by Friday, December 4, 2026): the referral-source step, and flagging a completely blank sex in the import report.
 
 For the step-by-step upload walkthrough and silent video overview, see:
 - Onboard a practice with the Practice Onboarding importer
 - [How do I move my practice's patient data into Medipyxis? (What's new video guide)](/whats-new/practice-data-import/)
+
+## Import order: referral sources and providers first
+
+Import referral sources and providers into the CRM as its own first step, before you import patients.
+
+- Prepare one clean, de-duplicated list of clinics and people. Keep one row for each unique name plus address, or for each NPI.
+- Then import patients and map them to that list, so a shared clinic or person is created only once.
+- Client data is taken as-is. Anything that does not match a referral source or provider already on the list is flagged in the import report. It is not silently changed, and it does not block the import.
+
+The nine patient-data steps in the table below are already in Practice Onboarding and still start at Step 1, Patients. The referral-source step is being added as its own first step (expected by Friday, December 4, 2026). Prepare the de-duplicated list now, and use this order once the step is available.
 
 ## Templates overview
 
@@ -31,6 +41,7 @@ Download the latest template directly from each step's **Upload** screen on `/ad
 
 | Step | Module | Template file name | Prerequisite | Produces ID column | Status |
 |---|---|---|---|---|---|
+| — | **Referral sources and providers (CRM)** | Template will be on the new step's Upload screen | Comes first, before Patients | — | Coming (expected December 4, 2026) |
 | 1 | **Patients** | `patient_import_template.csv` | — | `patient_uid` (`patients_import_results.csv`) | Active |
 | 2 | **Insurance** | `insurance_import_template.csv` | Step 1 (`patient_uid`) | — | Active |
 | 3 | **Medications** | `medications_import_template.csv` | Step 1 (`patient_uid`) | — | Active |
@@ -45,8 +56,8 @@ Download the latest template directly from each step's **Upload** screen on `/ad
 
 ## Step 1 — Patients (`patient_import_template.csv`)
 
-The Patients template contains **22 columns** across three groups:
-1. **Core demographic and provider fields** (11 columns — 3 required, 8 optional)
+The Patients template contains **23 columns** across three groups:
+1. **Core demographic and provider fields** (12 columns — 3 required, 9 optional)
 2. **Identity and duplicate-handling fields** (3 optional columns)
 3. **Patient consent attestation fields** (`consent_*`, 8 optional columns)
 
@@ -57,6 +68,7 @@ The Patients template contains **22 columns** across three groups:
 | `first_name` | **Required** | Text | Non-empty patient first name. | Row is rejected on Confirm if blank. |
 | `last_name` | **Required** | Text | Non-empty patient last name. | Row is rejected on Confirm if blank. |
 | `date_of_birth` | **Required** | Date (`YYYY-MM-DD`) | Valid calendar date in `YYYY-MM-DD` (recommended) or `MM/DD/YYYY`. Rollover dates such as `2026-02-31` are rejected before write. | Row is rejected if blank or not a real calendar date. |
+| `gender` (alias `sex`) | Optional | Text | Sex of the patient. Accepted values: `M`, `F`, `Male`, or `Female` (stored as `M` or `F`). Unknown, Other, or any other value is left blank. | Sex is not required and never blocks the import. A missing, unknown, or unrecognized value is left blank and flagged in the import report so it can be corrected later. The patient is still imported. |
 | `phone` | Optional | Text | Patient phone number (e.g., `555-123-4567`). | Stored as `null` if blank. |
 | `email` | Optional | Email | Must match `name@domain.tld` if provided. | Stored as `null` if blank; invalid format triggers a validation error. |
 | `address_street` | Optional | Text | Street address (e.g., `123 Main St`). | Stored as `null` if blank. |
@@ -65,6 +77,8 @@ The Patients template contains **22 columns** across three groups:
 | `address_zip` | Optional | Text (ZIP code) | 5-digit (`62701`) or 9-digit (`62701-1234`) US ZIP code. | Stored as `null` if blank. Invalid formats are flagged on Confirm. |
 | `provider_email` | Optional | Email | Email address of an existing clinician/provider in the facility (`user_profile` / `providers`). | **Matched:** Assigns the provider and sets patient status to `ASSIGNED`. **Blank or unmatched:** Imports the patient unassigned (`status = NEW`) and adds a non-blocking *Needs Follow-Up* warning so an admin can assign a provider later. |
 | `notes` | Optional | Text | Free-text onboarding or chart note (e.g., `Transferred from Dr. Adams`). | Saved to the patient's standalone `notes` table (`note_date` = import date, deduplicated by `(source, external_id)` on re-import). |
+
+The downloadable patient template already includes this Sex column (`gender`, or a `sex` header). Unrecognized values (including Unknown or Other) already import with a warning and are left blank. Flagging a completely blank sex in the import report is being added to the importer (expected by Friday, December 4, 2026); until then, a blank sex still imports without a warning.
 
 ### Identity & duplicate handling (`prior_ehr_*` and `duplicate_decision`)
 

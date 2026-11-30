@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <!-- seo:start -->
-<meta name="description" content="Complete column-by-column reference for all 9 Practice Onboarding CSV templates, including prior_ehr_mrn duplicate handling, the 8 consent_* patient consent attestation columns, persistent patient_uid downloads, and date formatting rules.">
+<meta name="description" content="Column-by-column reference for Practice Onboarding CSV templates. Referral sources and providers are imported first; a missing or unknown patient sex is flagged in the import report and does not block the import.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="https://help.medipyxis.com/admin/practice-onboarding-csv-reference/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Medipyxis Help">
 <meta property="og:title" content="Practice Data Import CSV templates and column reference — Medipyxis Help">
-<meta property="og:description" content="Complete column-by-column reference for all 9 Practice Onboarding CSV templates, including prior_ehr_mrn duplicate handling, the 8 consent_* patient consent attestation columns, persistent patient_uid downloads, and date formatting rules.">
+<meta property="og:description" content="Column-by-column reference for Practice Onboarding CSV templates. Referral sources and providers are imported first; a missing or unknown patient sex is flagged in the import report and does not block the import.">
 <meta property="og:url" content="https://help.medipyxis.com/admin/practice-onboarding-csv-reference/">
 <meta property="og:image" content="https://medipyxis.com/images/og-default.png">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="Practice Data Import CSV templates and column reference — Medipyxis Help">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Practice Data Import CSV templates and column reference — Medipyxis Help">
-<meta name="twitter:description" content="Complete column-by-column reference for all 9 Practice Onboarding CSV templates, including prior_ehr_mrn duplicate handling, the 8 consent_* patient consent attestation columns, persistent patient_uid downloads, and date formatting rules.">
+<meta name="twitter:description" content="Column-by-column reference for Practice Onboarding CSV templates. Referral sources and providers are imported first; a missing or unknown patient sex is flagged in the import report and does not block the import.">
 <meta name="twitter:image" content="https://medipyxis.com/images/og-default.png">
 <!-- seo:end -->
 </head>
@@ -65,13 +65,22 @@
 <div class="layout"><aside class="sidebar"><div class="sidebar-group"><a class="sidebar-item" href="/admin/role-config/">Configure organization roles and permissions</a><a class="sidebar-item active" href="/admin/practice-onboarding-csv-reference/">Practice Data Import CSV templates and column reference</a></div></aside><div class="content">
       <p class="breadcrumb"><a href="/">Help</a> / <a href="/admin/">Admin &amp; billing</a></p>
       <h1>Practice Data Import CSV templates and column reference</h1>
-      <div class="article-meta"><span class="meta-pill meta-pill--type">reference</span> <span class="meta-pill">⏱ 15 min read</span> <span class="meta-pill">Admin</span> <span class="meta-pill">Updated 2026-10-24</span></div>
-      <p>Use this column-by-column reference when preparing spreadsheets for the <strong>Practice Onboarding</strong> importer at <code>/administrator/practice-onboarding</code> (<strong>Practice Onboarding</strong> in the Administrator sidebar). Every column name, required flag, accepted value, validation rule, and fallback default below matches the live importer and downloadable CSV templates.</p>
+      <div class="article-meta"><span class="meta-pill meta-pill--type">reference</span> <span class="meta-pill">⏱ 15 min read</span> <span class="meta-pill">Admin</span> <span class="meta-pill">Updated 2026-11-30</span></div>
+      <p>Use this column-by-column reference when preparing spreadsheets for the <strong>Practice Onboarding</strong> importer at <code>/administrator/practice-onboarding</code> (<strong>Practice Onboarding</strong> in the Administrator sidebar). The nine patient-data templates below match the live importer and the downloadable CSV templates. Import order and sex rules on this page also reflect current import decisions, including two items still being added to the importer (expected by Friday, December 4, 2026): the referral-source step, and flagging a completely blank sex in the import report.</p>
       <p>For the step-by-step upload walkthrough and silent video overview, see:</p>
       <ul>
         <li>Onboard a practice with the Practice Onboarding importer</li>
         <li><a href="/whats-new/practice-data-import/">How do I move my practice's patient data into Medipyxis? (What's new video guide)</a></li>
       </ul>
+
+      <h2 id="import-order-crm-first">Import order: referral sources and providers first</h2>
+      <p>Import referral sources and providers into the CRM as its own first step, before you import patients.</p>
+      <ul>
+        <li>Prepare one clean, de-duplicated list of clinics and people. Keep one row for each unique name plus address, or for each NPI.</li>
+        <li>Then import patients and map them to that list, so a shared clinic or person is created only once.</li>
+        <li>Client data is taken as-is. Anything that does not match a referral source or provider already on the list is flagged in the import report. It is not silently changed, and it does not block the import.</li>
+      </ul>
+      <p>The nine patient-data steps in the table below are already in Practice Onboarding and still start at Step 1, Patients. The referral-source step is being added as its own first step (expected by Friday, December 4, 2026). Prepare the de-duplicated list now, and use this order once the step is available.</p>
 
       <h2 id="templates-overview">Templates overview</h2>
       <p>Download the latest template directly from each step's <strong>Upload</strong> screen on <code>/administrator/practice-onboarding</code>. Templates include a UTF-8 byte-order mark (BOM) and a leading <code>sep=,</code> hint line so Microsoft Excel opens them cleanly; the importer strips <code>sep=,</code> automatically when you upload the file back.</p>
@@ -87,6 +96,14 @@
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td>—</td>
+            <td><strong>Referral sources and providers (CRM)</strong></td>
+            <td>Template will be on the new step's Upload screen</td>
+            <td>Comes first, before Patients</td>
+            <td>—</td>
+            <td>Coming (expected December 4, 2026)</td>
+          </tr>
           <tr>
             <td>1</td>
             <td><strong>Patients</strong></td>
@@ -163,9 +180,9 @@
       </table>
 
       <h2 id="step-1-patients">Step 1 — Patients (<code>patient_import_template.csv</code>)</h2>
-      <p>The Patients template contains <strong>22 columns</strong> across three groups:</p>
+      <p>The Patients template contains <strong>23 columns</strong> across three groups:</p>
       <ol>
-        <li><strong>Core demographic and provider fields</strong> (11 columns — 3 required, 8 optional)</li>
+        <li><strong>Core demographic and provider fields</strong> (12 columns — 3 required, 9 optional)</li>
         <li><strong>Identity and duplicate-handling fields</strong> (3 optional columns)</li>
         <li><strong>Patient consent attestation fields</strong> (<code>consent_*</code>, 8 optional columns)</li>
       </ol>
@@ -202,6 +219,13 @@
             <td>Date (<code>YYYY-MM-DD</code>)</td>
             <td>Valid calendar date in <code>YYYY-MM-DD</code> (recommended) or <code>MM/DD/YYYY</code>. Rollover dates such as <code>2026-02-31</code> are rejected before write.</td>
             <td>Row is rejected if blank or not a real calendar date.</td>
+          </tr>
+          <tr>
+            <td><code>gender</code> (alias <code>sex</code>)</td>
+            <td>Optional</td>
+            <td>Text</td>
+            <td>Sex of the patient. Accepted values: <code>M</code>, <code>F</code>, <code>Male</code>, or <code>Female</code> (stored as <code>M</code> or <code>F</code>). Unknown, Other, or any other value is left blank.</td>
+            <td>Sex is not required and never blocks the import. A missing, unknown, or unrecognized value is left blank and flagged in the import report so it can be corrected later. The patient is still imported.</td>
           </tr>
           <tr>
             <td><code>phone</code></td>
@@ -262,6 +286,7 @@
         </tbody>
       </table>
 
+      <p>The downloadable patient template already includes this Sex column (<code>gender</code>, or a <code>sex</code> header). Unrecognized values (including Unknown or Other) already import with a warning and are left blank. Flagging a completely blank sex in the import report is being added to the importer (expected by Friday, December 4, 2026); until then, a blank sex still imports without a warning.</p>
       <h3 id="patients-identity-duplicate-handling">Identity &amp; duplicate handling (<code>prior_ehr_*</code> and <code>duplicate_decision</code>)</h3>
       <p>When migrating from another EHR, two different patients can legitimately share a first name, last name, and date of birth, or the same CSV may be uploaded more than once. Medipyxis uses three optional columns to prevent both silent wrong-person merges and accidental duplicate charts:</p>
       <table>
@@ -961,6 +986,7 @@
     </div>    <aside class="toc">
       <p class="toc-label">On this page</p>
       <ul class="toc-list">
+        <li><a class="" href="#import-order-crm-first">Import order: referral sources first</a></li>
         <li><a class="" href="#templates-overview">Templates overview</a></li>
         <li><a class="" href="#step-1-patients">Step 1 — Patients</a></li>
         <li><a class="indent-3" href="#patients-core-columns">Core demographic &amp; provider columns</a></li>
