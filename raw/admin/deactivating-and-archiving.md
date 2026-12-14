@@ -51,11 +51,11 @@ Before deactivating: 1. Switch to the facility you are closing, then resolve or 
 
 Deactivation steps: 1. Navigate to Facilities in the sidebar. 2. On the Active Facilities tab, locate the facility row and confirm it shows Active in the STATUS column. 3. In the ACTIONS column, click the Deactivate button (the circled X icon). 4. The facility is deactivated immediately — there is no confirmation step — and a "Facility deactivated successfully" message appears.
 
+![Facility Management page showing the Active Facilities and Deactivated Facilities tabs, with one active facility in the list.](/assets/admin/17-deactivated-facilities-reactivate.png)
+
 After deactivation, the facility moves to the Deactivated Facilities tab and its STATUS badge reads Inactive (red). The facility remains listed there for historical reference.
 
 Reactivating: Open the Deactivated Facilities tab and click the Reactivate button (the check-mark icon) in the facility's row to restore it to active status. Users previously assigned to it regain access.
-
-![Facility Management page showing the Active Facilities and Deactivated Facilities tabs, with one active facility in the list.](/assets/admin/17-deactivated-facilities-reactivate.png)
 
 ---
 
