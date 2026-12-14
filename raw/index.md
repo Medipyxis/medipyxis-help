@@ -30,6 +30,46 @@ Welcome. These articles cover the Visit Wizard, from starting a visit to signing
 ## Billing
 - [Verify insurance eligibility (270/271)](./modules/billing/eligibility-and-verify-insurance.md)
 - [Stedi Actions Inbox](./modules/billing/stedi-actions-inbox.md)
+- [How Medipyxis validates ICD-10 diagnosis codes](./modules/billing/diagnosis-code-validation.md)
 
 ## Admin & billing
 - [Configure organization roles and permissions](./admin/role-config.md)
+
+## Fleet calendar
+
+- [Create an appointment in the Fleet Calendar](./modules/fleet-calendar/create-appointment.md)
+- [Fleet Calendar overview](./modules/fleet-calendar/overview.md)
+- [Manage your day as a clinician](./modules/fleet-calendar/my-day.md)
+- [Review provider routes and export reports](./modules/fleet-calendar/route-optimization.md)
+
+## More & fax
+
+- [Compose and send an outbound fax](./modules/more-fax/send-fax.md)
+- [More (Fax) overview](./modules/more-fax/overview.md)
+- [File a received fax to a patient chart](./modules/more-fax/file-to-chart.md)
+
+## Patient management
+
+- [Patient Management — overview](./modules/patient-management/overview.md)
+- [Sync patient history with ZusHealth (TEFCA)](./modules/patient-management/zus-tefca.md)
+
+## Orders & DME
+
+- [Orders & DME overview](./modules/orders-dme/overview.md)
+- [Create a DME order](./modules/orders-dme/create-dme-order.md)
+
+## Admin & billing
+
+- [Deactivate a facility, archive a patient, and disable a user](./admin/deactivating-and-archiving.md)
+- [Security settings and HIPAA compliance](./admin/security-and-compliance.md)
+- [Turn off email notifications](./admin/turn-off-email-notifications.md)
+
+## Get started
+
+- [Clinician first hour](./getting-started/by-role/clinician.md)
+
+## Quick reference
+
+- [Nurse daily cheat sheet](./quick-reference/nurse-daily.md)
+- [Intake coordinator cheat sheet](./quick-reference/intake-coordinator.md)
+- [Biller cheat sheet](./quick-reference/biller.md)
