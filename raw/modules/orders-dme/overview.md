@@ -15,7 +15,9 @@ tags: [orders, DME, laboratory, imaging, referrals, home-health]
 
 Orders & DME is the per-patient hub for generating and tracking clinical orders that flow out of a visit — from durable medical equipment to outbound referrals. It opens from the Orders & DME tile on a patient's chart.
 
-Orders & DME — order types run as tabs across the top.
+![Orders & DME — order types run as tabs across the top.](/assets/orders-dme/19-orders-dme-tabs.jpg)
+
+*Orders & DME — order types run as tabs across the top.*
 
 ---
 

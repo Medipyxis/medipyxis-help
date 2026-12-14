@@ -15,7 +15,9 @@ tags: [scheduling, routing, fleet, calendar]
 
 The Fleet Calendar is the multi-provider scheduling and routing surface that shows every appointment across your facility in one view, organized by provider and day.
 
-Fleet Calendar — Day view. Each column represents one provider; appointment cards are color-coded by status.
+![Fleet Calendar — Day view. Each column represents one provider; appointment cards are color-coded by status.](/assets/fleet-calendar/10-fleet-calendar-day.jpg)
+
+*Fleet Calendar — Day view. Each column represents one provider; appointment cards are color-coded by status.*
 
 ---
 
@@ -69,4 +71,6 @@ Provider filters live in the Fleet Calendar toolbar, and a View Map action opens
 
 ## Month view
 
-Month view — click any date tile to drill into Day view.
+![Month view — click any date tile to drill into Day view.](/assets/fleet-calendar/10-fleet-calendar-month.jpg)
+
+*Month view — click any date tile to drill into Day view.*

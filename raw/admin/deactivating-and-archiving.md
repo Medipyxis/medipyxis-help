@@ -55,6 +55,8 @@ After deactivation, the facility moves to the Deactivated Facilities tab and its
 
 Reactivating: Open the Deactivated Facilities tab and click the Reactivate button (the check-mark icon) in the facility's row to restore it to active status. Users previously assigned to it regain access.
 
+![Facility Management page showing the Active Facilities and Deactivated Facilities tabs, with one active facility in the list.](/assets/admin/17-deactivated-facilities-reactivate.png)
+
 ---
 
 ## Disable a user

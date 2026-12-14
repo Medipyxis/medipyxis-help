@@ -30,14 +30,18 @@ Book a patient visit and assign it to a provider from the Fleet Calendar.
 - Click Create Appointment (top of the calendar), or in Day view hover over an empty hour in a provider's column and click + Create Appointment — that pre-fills the provider, the date you are viewing, and the hour. The Create New Appointment dialog opens.
 - Select the Patient (required). Type the patient's name or MRN in the Patient field and choose the matching record from the dropdown.
 
-Top half of the Create New Appointment dialog.
+![Top half of the Create New Appointment dialog.](/assets/fleet-calendar/09-create-appt-top.png)
+
+*Top half of the Create New Appointment dialog.*
 
 - Choose a Visit Type. Select from the Visit Type dropdown (options come from your organization's configured visit types).
 - Set Place of Service and Discipline. Pick the Place of Service (POS code) and the Discipline from their dropdowns.
 - Assign a Provider / Clinician (required). Choose from the Provider / Clinician list. The badge next to the field shows your facility's time zone — appointment times are in that time zone.
 - Set Date, Time Slot, and Duration (all required). Pick the Date, choose a Time Slot (15-minute steps from 06:00 to 19:45), and select a Duration from the dropdown (15, 30, 45, 60, 90, or 120 minutes).
 
-Bottom half of the Create New Appointment dialog.
+![Bottom half of the Create New Appointment dialog.](/assets/fleet-calendar/09-create-appt-bottom.png)
+
+*Bottom half of the Create New Appointment dialog.*
 
 - Add Notes / Purpose (optional). Use the Notes / Purpose field for clinical context or the reason for the visit, visible to the assigned clinician.
 - Configure Recurrence (optional). Set Recurrence to Daily, Weekly, Every 2 weeks, or Monthly to repeat the appointment. When recurrence is on, a Recurrence End Date is required. A series can include at most 52 visits. Custom needs specific dates that this dialog does not collect, so it cannot be booked from here.

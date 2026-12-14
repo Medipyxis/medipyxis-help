@@ -15,7 +15,9 @@ tags: [fax, outbound, inbound, review-queue]
 
 The Fax Center is the dedicated interface for managing outbound and inbound fax activity — a complement to the automated fax ingestion that flows through Referral Intake. Open it from Fax Center in the sidebar. Sending and filing faxes is available to admins, clinicians, clinical managers, medical directors, billers, and referral coordinators.
 
-Fax Review Queue — incoming faxes awaiting review or routing.
+![Fax Review Queue — incoming faxes awaiting review or routing.](/assets/more-fax/15-fax-review-queue.jpg)
+
+*Fax Review Queue — incoming faxes awaiting review or routing.*
 
 ---
 
