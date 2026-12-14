@@ -31,7 +31,9 @@ Generate a durable medical equipment prescription from the Orders & DME module o
 - Select the DME tab.
 - Click New DME Order. If the patient has no DME orders yet, the button reads Create DME Order.
 
-DME order creation form — fill fields from top to bottom.
+![DME order creation form — fill fields from top to bottom.](/assets/orders-dme/21-dme-order-form.png)
+
+*DME order creation form — fill fields from top to bottom.*
 
 - Select the recipient. In Select recipient for DME Order, search for and choose a vendor or a home health agency, then click Continue. The list shows the vendors enabled for your clinic and your home health agencies.
 - Choose the form. In Choose custom form, pick the order form to use. You see the vendor's own forms for DME. If the vendor has none, you get a Medipyxis standard order form.

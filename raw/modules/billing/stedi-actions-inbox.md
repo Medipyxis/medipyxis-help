@@ -21,6 +21,8 @@ Open it at **Billing → Stedi Actions**.
 
 ## What lands here
 
+![Stedi Actions inbox listing open events, with the status tabs and the Event Type, Payer, Assignee, and Search filters.](/assets/billing/23-stedi-what-lands-here.png)
+
 Events are filtered to your facility. There are four event types:
 
 | **Event type** | **What it means** |
@@ -54,6 +56,8 @@ For events tied to a claim or an enrollment, **Open →** takes you to the claim
 ---
 
 ## Actions
+
+![An expanded Claim rejected event in Stedi Actions, showing Event Detail, Linked Record, and the Activity panel with the Assign, Note, Resolve, Dismiss, and Stamp Facility buttons.](/assets/billing/23-stedi-actions.png)
 
 The expanded panel has four actions:
 
