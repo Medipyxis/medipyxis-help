@@ -4,6 +4,7 @@ title: Turn off email notifications
 module: admin
 audience: [clinician, admin, intake, billing]
 type: how-to
+estimated_minutes: 4
 last_reviewed: 2026-12-14
 ---
 
