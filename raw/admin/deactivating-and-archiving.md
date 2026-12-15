@@ -51,9 +51,18 @@ Do not use Archive as a substitute for merging duplicate records. Archiving a du
 
 Deactivating a facility removes it from active scheduling, referral routing, and billing workflows. It does not delete any data. Only an admin, clinical manager, or medical director can deactivate or reactivate a facility. If you click Deactivate or Reactivate and the facility stays on the same tab, your role can't make this change; ask one of those roles or Medipyxis support.
 
-Before deactivating: 1. Switch to the facility you are closing, then resolve or reassign its open referrals in Referral Intake. 2. Resolve all open claims for that facility (Billing Operations → Billing Work Queue). 3. Notify all users assigned to this facility that they will lose access to facility-scoped screens.
+Before deactivating:
 
-Deactivation steps: 1. Navigate to Facilities in the sidebar. 2. On the Active Facilities tab, locate the facility row and confirm it shows Active in the STATUS column. 3. In the ACTIONS column, click the Deactivate button (the circled X icon). 4. The facility is deactivated immediately — there is no confirmation step — and a "Facility deactivated successfully" message appears.
+1. Switch to the facility you are closing, then resolve or reassign its open referrals in Referral Intake.
+2. Resolve all open claims for that facility (Billing Operations → Billing Work Queue).
+3. Notify all users assigned to this facility that they will lose access to facility-scoped screens.
+
+Deactivation steps:
+
+1. Navigate to Facilities in the sidebar.
+2. On the Active Facilities tab, locate the facility row and confirm it shows Active in the STATUS column.
+3. In the ACTIONS column, click the Deactivate button (the circled X icon).
+4. The facility is deactivated immediately — there is no confirmation step — and a "Facility deactivated successfully" message appears.
 
 ![Facility Management page showing the Active Facilities and Deactivated Facilities tabs, with one active facility in the list.](/assets/admin/17-deactivated-facilities-reactivate.png)
 
@@ -67,9 +76,18 @@ Reactivating: Open the Deactivated Facilities tab and click the Reactivate butto
 
 Disabling a user prevents them from logging in without deleting their account or their activity history.
 
-Before disabling: 1. Reassign any open referrals the user owns: in Referral Intake, choose the departing user in the All Users filter, then open each referral and assign it to someone else. 2. Remove the user from any active Fleet Calendar routes scheduled in the future.
+Before disabling:
 
-Disable steps: 1. Navigate to HR & Compliance and open Facility Users. 2. Find the user by name or email. 3. Click Edit user (pencil icon) to open Edit User Profile. 4. Set Status to Inactive, then click Save Changes. 5. The user is signed out and can no longer sign in.
+1. Reassign any open referrals the user owns: in Referral Intake, choose the departing user in the All Users filter, then open each referral and assign it to someone else.
+2. Remove the user from any active Fleet Calendar routes scheduled in the future.
+
+Disable steps:
+
+1. Navigate to HR & Compliance and open Facility Users.
+2. Find the user by name or email.
+3. Click Edit user (pencil icon) to open Edit User Profile.
+4. Set Status to Inactive, then click Save Changes.
+5. The user is signed out and can no longer sign in.
 
 Effect:
 

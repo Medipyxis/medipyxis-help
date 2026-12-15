@@ -35,7 +35,11 @@ User authentication is managed centrally by Medipyxis. If your organization requ
 
 User activity in Medipyxis is recorded to an activity log for accountability and HIPAA audit purposes.
 
-To access activity logs: 1. Navigate to HR & Compliance and open Activity Logs. 2. Filter the log by user, time period (Today, This Week, Last 7 Days, Last 30 Days, or All Time), and action type (for example Login, Role Change, User Edit, or Policy Acknowledgment). You can also search the log. 3. Each entry records when it happened, who did it, the action, and a description. Many entries record that a person opened a page (for example, Accessed Patients), not the specific change they made there.
+To access activity logs:
+
+1. Navigate to HR & Compliance and open Activity Logs.
+2. Filter the log by user, time period (Today, This Week, Last 7 Days, Last 30 Days, or All Time), and action type (for example Login, Role Change, User Edit, or Policy Acknowledgment). You can also search the log.
+3. Each entry records when it happened, who did it, the action, and a description. Many entries record that a person opened a page (for example, Accessed Patients), not the specific change they made there.
 
 HIPAA requires an audit trail for access to PHI (45 CFR §164.312(b)). The Activity Logs page shows HR and account activity such as sign-ins, role changes, and user edits, plus the pages each person opened. It does not list field-by-field changes to patient records. For questions about a specific change, contact Medipyxis support. Log data is covered as protected health information under your BAA with Medipyxis, and is retained per HIPAA record-retention requirements.
 

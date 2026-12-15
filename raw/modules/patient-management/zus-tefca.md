@@ -39,7 +39,10 @@ Imported data appears in the patient chart's Zus Health Data section with proven
   - In the chart, click the Pull from Zus Health button (the circular-arrows icon next to the last-sync pill in the Zus Health Data section).
   - In the Precharting tab, click Pull from Zus Health.
 
-The importer fetches the latest external record and maps allergies, medications, labs, surgeries, vaccinations, and conditions into the chart. 3. If ZusHealth finds more than one possible match for the patient, review the candidates and click Link this record only on the one you have confirmed is the same person. 4. Review the imported rows. Provenance badges mark what came from ZusHealth; the last-sync pill shows the sync time.
+The importer fetches the latest external record and maps allergies, medications, labs, surgeries, vaccinations, and conditions into the chart.
+
+3. If ZusHealth finds more than one possible match for the patient, review the candidates and click Link this record only on the one you have confirmed is the same person.
+4. Review the imported rows. Provenance badges mark what came from ZusHealth; the last-sync pill shows the sync time.
 
 When you open the chart of a patient who is already linked to ZusHealth and has never been synced, or whose last sync is more than 30 days old, Medipyxis pulls the record automatically in the background.
 
