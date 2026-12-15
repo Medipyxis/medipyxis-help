@@ -37,7 +37,11 @@ Patient records must be archived — not deleted — to preserve the audit trail
 
 Archiving needs an internet connection. The Archive button does not appear for patients marked deceased.
 
-Effect of archiving: - The patient record moves to the Archived status filter; they no longer appear in active patient lists. - All historical visits, claims, and documents are retained. To see an archived patient, choose Archived in the status filter on All Patients. - To restore a patient, choose Archived in the status filter, click Restore on the patient's card, and confirm.
+Effect of archiving:
+
+- The patient record moves to the Archived status filter; they no longer appear in active patient lists.
+- All historical visits, claims, and documents are retained. To see an archived patient, choose Archived in the status filter on All Patients.
+- To restore a patient, choose Archived in the status filter, click Restore on the patient's card, and confirm.
 
 Do not use Archive as a substitute for merging duplicate records. Archiving a duplicate leaves two records. There is no merge action in the app; if you find a duplicate patient record, ask Medipyxis support to consolidate it.
 
@@ -67,7 +71,10 @@ Before disabling: 1. Reassign any open referrals the user owns: in Referral Inta
 
 Disable steps: 1. Navigate to HR & Compliance and open Facility Users. 2. Find the user by name or email. 3. Click Edit user (pencil icon) to open Edit User Profile. 4. Set Status to Inactive, then click Save Changes. 5. The user is signed out and can no longer sign in.
 
-Effect: - The user cannot log in. - Their historical audit log entries, visit notes, and claim signatures are preserved unchanged.
+Effect:
+
+- The user cannot log in.
+- Their historical audit log entries, visit notes, and claim signatures are preserved unchanged.
 
 Disabling is preferable to deleting for departing employees. Deleted accounts remove the link between the user's identity and their historical actions, which breaks audit trail continuity.
 
