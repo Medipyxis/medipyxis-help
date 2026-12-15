@@ -61,7 +61,11 @@ The vendor's page opens. Its **Clinics** tab lists the clinics where it is enabl
 
 1. Click **Orders & DME** in the menu, then click **Manage Vendors**.
 2. On **Vendor Management**, click **Form Builder**. To see the forms you already have, click **Request Forms**, then **Create New Form**.
-3. Under **Form Settings**: - **Start from Template** (optional): load a pre-built form to customize. - **Form Name**: the name staff see when they pick a form. - **Form Type**: the kind of order, such as **DME - DME Supplier**, **Labs - Laboratory**, **Imaging - Imaging Center**, **Referrals - Specialist Practice** or **Home Health - Home Health Agency**. - **Linked Vendor**: pick the vendor you added in step 2. To offer the form to every vendor on that order type, pick **Shared — offered to every vendor on this form type** instead.
+3. Under **Form Settings**:
+  - **Start from Template** (optional): load a pre-built form to customize.
+  - **Form Name**: the name staff see when they pick a form.
+  - **Form Type**: the kind of order, such as **DME - DME Supplier**, **Labs - Laboratory**, **Imaging - Imaging Center**, **Referrals - Specialist Practice** or **Home Health - Home Health Agency**.
+  - **Linked Vendor**: pick the vendor you added in step 2. To offer the form to every vendor on that order type, pick **Shared — offered to every vendor on this form type** instead.
 4. On the **Build Form** tab, add sections and drag fields onto the form. Mark the important fields as required. Use the **Preview** tab to check the result.
 5. Click **Save Template**.
 

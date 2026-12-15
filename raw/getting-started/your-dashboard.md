@@ -22,7 +22,7 @@ Platform overview and navigation tour — orient yourself to where things live i
 
 ### 1. Welcome banner
 
-**Welcome Back, !**, your job title badge (if your admin set one), and your role. The **On Duty** and **HIPAA** badges are fixed labels. There is no duty status to switch.
+**Welcome Back, [Your Name]!**, your job title badge (if your admin set one), and your role. The **On Duty** and **HIPAA** badges are fixed labels. There is no duty status to switch.
 
 ### 2. KPI tiles
 

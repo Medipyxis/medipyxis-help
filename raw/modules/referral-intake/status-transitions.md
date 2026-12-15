@@ -16,7 +16,9 @@ Use this as a map of the six referral columns on the Patient Intake board. Creat
 
 ## The six columns
 
-New Referrals ↓ Info Needed ←→ Financial ↓ ↓ Ready for Assignment ↓ Assigned (card stays on the board; schedule from the card or from Fleet Calendar) ↓ Any column can be dragged to Non-Admit
+- New Referrals ↓ Info Needed ←→ Financial
+- ↓ ↓ Ready for Assignment ↓ Assigned (card stays on the board; schedule from the card or from Fleet Calendar)
+- ↓ Any column can be dragged to Non-Admit
 
 ---
 

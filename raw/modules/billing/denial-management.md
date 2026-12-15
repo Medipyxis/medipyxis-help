@@ -56,7 +56,10 @@ The list also shows **Not Appealed (legacy)** and **Appeal Approved (legacy)**. 
 *The Denials view. The Appeal Status column shows the current stage for each denial. Items in Not Started or Needs Review need attention first.*
 
 2. **Identify priority denials.** Use the **Appeal status filter** to find items that have not been actioned (for example **Not Started** or **Needs Review**). Click **Export CSV** to work the list in a spreadsheet.
-3. **Open the denial record.** Click the eye icon (**View / update denial**) on the row. The **Denial / Appeal Workflow** window opens with the claim number and patient, an **Appeal status** section, and **Notes**. Review: - The denial reason and category shown in the table, plus the ERA or payer correspondence. - The original claim's date of service, procedure codes, and diagnosis codes (open the claim from the **Claims** tab). - Any previous appeal history in the denial notes.
+3. **Open the denial record.** Click the eye icon (**View / update denial**) on the row. The **Denial / Appeal Workflow** window opens with the claim number and patient, an **Appeal status** section, and **Notes**. Review:
+  - The denial reason and category shown in the table, plus the ERA or payer correspondence.
+  - The original claim's date of service, procedure codes, and diagnosis codes (open the claim from the **Claims** tab).
+  - Any previous appeal history in the denial notes.
 4. **Set status to Needs Review.** In **Appeal status**, select **Needs Review** and click **Save**. This signals to other billers that the denial is being worked.
 5. **Determine the root cause.** Common denial categories and typical responses:
 

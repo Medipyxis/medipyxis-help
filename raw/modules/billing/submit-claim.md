@@ -85,7 +85,12 @@ The form is one long page. Its numbered parts are:
 
 ![CMS-1500 claim form Section 24 Service Lines & Charges.](/assets/billing/48-img3.png)
 
-12. **Complete Section 25-30 and Section 31-33.** These fields are generally auto-populated from your facility and provider configuration: - **25** Tax ID Number — verify the EIN is correct for the billing entity. - **27** Accept Assignment — confirm it matches your payer contract. - **28** Total Charge adds up every line in Section 24 and is read-only. - **31** Rendering Provider — the NPI comes from the clinician on the selected visit. - **32** Facility and **33** Billing Provider — confirm addresses and NPIs match your payer enrollment.
+12. **Complete Section 25-30 and Section 31-33.** These fields are generally auto-populated from your facility and provider configuration:
+  - **25** Tax ID Number — verify the EIN is correct for the billing entity.
+  - **27** Accept Assignment — confirm it matches your payer contract.
+  - **28** Total Charge adds up every line in Section 24 and is read-only.
+  - **31** Rendering Provider — the NPI comes from the clinician on the selected visit.
+  - **32** Facility and **33** Billing Provider — confirm addresses and NPIs match your payer enrollment.
 13. **Validate the claim.** Click **Validate Claim** in the Quick Actions bar. Errors and warnings open in a panel at the top of the form; click an item to jump to the field.
 14. **Save or submit the claim.** Click **Save Changes** to save without submitting, or **Submit Claim** to send it to the payer through Stedi. A confirmation prompt appears before either action completes. **Save Changes** is available once a patient is selected and you have unsaved changes; **Submit Claim** is available once the required fields are complete.
 

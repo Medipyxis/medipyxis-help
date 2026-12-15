@@ -39,7 +39,10 @@ A patient's notes are in three places in the chart. **Progress Notes** holds the
 ### See a patient's notes
 
 1. Open the patient from **All Patients**.
-2. On the patient's chart, use the tiles at the top: - Click **Progress Notes** to see the signed visit notes. You can search them and filter by **Note Type** (**Initial Evaluation** or **Visit Form**). For each note you can view the PDF, download it, download the clinical note without the billing sections, email it, or send it by fax. A **Not signed** badge means the visit was never signed and locked. - Click **Patient Timeline**, then the **Notes** tab, to see patient notes, newest first. - Click **Medical History**, then the **Referral Notes** tab, to see the referrer's clinical notes.
+2. On the patient's chart, use the tiles at the top:
+  - Click **Progress Notes** to see the signed visit notes. You can search them and filter by **Note Type** (**Initial Evaluation** or **Visit Form**). For each note you can view the PDF, download it, download the clinical note without the billing sections, email it, or send it by fax. A **Not signed** badge means the visit was never signed and locked.
+  - Click **Patient Timeline**, then the **Notes** tab, to see patient notes, newest first.
+  - Click **Medical History**, then the **Referral Notes** tab, to see the referrer's clinical notes.
 
 ![Patient chart with the tiles at the top, including Progress Notes and Patient Timeline.](/assets/patient-management/50-img1.png)
 
@@ -68,7 +71,13 @@ You can also add a patient note from the referral drawer. Open the referral, cli
 1. On the patient's chart, click **Wound Cockpit**.
 2. On the wound's card, click **Details**.
 3. Click the **Timeline** tab, then the **Notes** sub-tab. You can also click **Addendum** on a visit in the timeline. That opens the form with the visit's signed note already picked.
-4. In **Add Addendum to Progress Note**, fill in: - **Addendum Note**: what you are adding. - **Select Progress Note**: the signed note this addendum belongs to. - **Type of Addendum**: **Correction**, **Clarification**, **Late entry**, **Fabrication remediation** or **Other**. - **Reason**: why you are adding it (at least 10 characters). - **Provider Signature**: draw your signature. - **Electronic Signature by** and **Signed Date**.
+4. In **Add Addendum to Progress Note**, fill in:
+  - **Addendum Note**: what you are adding.
+  - **Select Progress Note**: the signed note this addendum belongs to.
+  - **Type of Addendum**: **Correction**, **Clarification**, **Late entry**, **Fabrication remediation** or **Other**.
+  - **Reason**: why you are adding it (at least 10 characters).
+  - **Provider Signature**: draw your signature.
+  - **Electronic Signature by** and **Signed Date**.
 5. Click **Submit Addendum**.
 
 If the date you enter doesn't match the visit's date, a warning asks you to confirm. Click **Cancel & Check Selected Visit Note** to pick another note. If the note is correct, click **Confirm & Attach to … Visit Anyway**.

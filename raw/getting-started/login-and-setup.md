@@ -37,8 +37,8 @@ If the link has expired or was already used, you see **That link has expired**. 
 1. **Go to https://app.medipyxis.com/login.**
 2. **Enter your Email Address and Password.** Tick **Remember me** if you want Medipyxis to fill in your email next time on this browser. It never stores your password.
 3. **Click Sign In Securely.** You see "Login successful! Welcome back!" and land on your **Dashboard**.
-4. **Check the header.** The text next to the Medipyxis logo shows your current **Organization**. Your profile button on the top-right shows your name, email, and your role and current **Facility** (for example, "admin • ").
-5. **Switch facility (if you have access to more than one).** Click your profile button on the top-right, then click **Switch Facility**. Search or pick the facility you want. You see "Switched to " and Medipyxis reloads your dashboard for that facility. Every sidebar link now works inside that facility, and your role follows the role you hold there.
+4. **Check the header.** The text next to the Medipyxis logo shows your current **Organization**. Your profile button on the top-right shows your name, email, and your role and current **Facility** (for example, "admin • [Facility Name]").
+5. **Switch facility (if you have access to more than one).** Click your profile button on the top-right, then click **Switch Facility**. Search or pick the facility you want. You see "Switched to [Facility Name]" and Medipyxis reloads your dashboard for that facility. Every sidebar link now works inside that facility, and your role follows the role you hold there.
 
 ![Dashboard with the facility switcher open from the profile button.](/assets/getting-started/53-img1.png)
 
@@ -46,7 +46,7 @@ If the link has expired or was already used, you see **That link has expired**. 
 
 ## Result
 
-You see the **Welcome Back, !** banner, and the sidebar shows the modules your role can use in this facility.
+You see the **Welcome Back, [Your Name]!** banner, and the sidebar shows the modules your role can use in this facility.
 
 Facility is "sticky" — Medipyxis remembers the last facility you used and takes you there on next login.
 
