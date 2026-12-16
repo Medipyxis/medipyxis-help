@@ -190,3 +190,15 @@ document.addEventListener('DOMContentLoaded', () => {
   if (document.body) loadClearFeed();
   else document.addEventListener('DOMContentLoaded', loadClearFeed);
 })();
+
+// ---------- Mobile sidebar: closed <details> under 768 px (DPP-16) ----------
+// Fallback for browsers without ::details-content: open the sidebar on wider screens.
+(function () {
+  if (window.CSS && CSS.supports && CSS.supports('selector(::details-content)')) return;
+  const items = document.querySelectorAll('details.sidebar-mobile');
+  if (!items.length) return;
+  const mq = window.matchMedia('(max-width: 768px)');
+  const sync = () => items.forEach(d => { d.open = !mq.matches; });
+  sync();
+  if (mq.addEventListener) mq.addEventListener('change', sync);
+})();
