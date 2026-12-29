@@ -2,13 +2,25 @@
 id: whats-new
 title: What's new, in video
 type: whats-new
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-29
 tags: [whats-new, video]
 ---
 
 # What's new, in video
 
-Short silent videos of recent changes in Medipyxis, each with a description of what is on screen and why it matters.
+Short videos of recent changes in Medipyxis, each with a description or transcript of what is on screen and why it matters.
+
+## How do I use SNF rounding on My Clinical Day?
+
+[SNF rounding](https://help.medipyxis.com/whats-new/snf-rounding/) · 1 short video with narration
+
+My Clinical Day groups residents by nursing home building. Click Round on a resident's card to document the visit one step at a time, from Wounds through Wrap-up.
+
+## How do I look up a PointClickCare resident, view the chart, and send a signed note?
+
+[PointClickCare screens](https://help.medipyxis.com/whats-new/pointclickcare-screens/) · 1 short video with narration
+
+Look up a PointClickCare resident, view a linked resident's PointClickCare chart, and send a signed, locked note to PointClickCare. Server-side PointClickCare (PCC) sync stays off until a practice links a PCC facility.
 
 ## What happens when a practice protocol is adopted or turned off?
 
